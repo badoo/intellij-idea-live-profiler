@@ -44,7 +44,7 @@ intellij {
 }
 
 dependencies {
-    implementation 'org.apache.commons:commons-lang3:3.1'
+    implementation 'org.apache.commons:commons-lang3:3.18.0'
 }
 
 sourceSets {
